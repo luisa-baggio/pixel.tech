@@ -2,4 +2,6 @@
 	import ShaderRunner from '$lib/engine/ShaderRunner.svelte';
 </script>
 
-<ShaderRunner />
+<div class="-z-1 h-dvh w-dvw">
+	<ShaderRunner />
+</div>
