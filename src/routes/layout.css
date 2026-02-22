@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+@layer utilities {
+	.pixel-grid {
+		background-image:
+			linear-gradient(hsl(240 12% 18% / 0.3) 1px, transparent 1px),
+			linear-gradient(90deg, hsl(240 12% 18% / 0.3) 1px, transparent 1px);
+		background-size: 16px 16px;
+	}
+}
