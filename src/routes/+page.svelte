@@ -156,8 +156,4 @@
 		background-size: 32px 32px;
 		background-color: hsl(240 20% 4%);
 	}
-
-	.neon-text-green {
-		text-shadow: 0 0 10px rgba(163, 230, 53, 0.3);
-	}
 </style>
